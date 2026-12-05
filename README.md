@@ -1,4 +1,6 @@
 # NEURALINP
+
+[![DOI](https://zenodo.org/badge/github/1484480461.svg)](https://doi.org/10.5281/zenodo.24858145)
 Computational prototype for longitudinal monitoring of biopsychosocial indicators in mental health.
 
 
