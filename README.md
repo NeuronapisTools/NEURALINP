@@ -1,2 +1,13 @@
 # NEURALINP
 Computational prototype for longitudinal monitoring of biopsychosocial indicators in mental health.
+
+
+## NEURALINP — v0.1.0 development snapshot
+
+Computational prototype for longitudinal monitoring of biopsychosocial indicators in mental health, developed by NEURONAPIS. Portuguese interface; HTML, CSS, JavaScript, Chart.js and localStorage. Deterministic experimental scoring, not AI or machine learning.
+
+Run locally with `python -m http.server 8000`, then open `http://localhost:8000/index.html`. Internet access is needed for the Chart.js CDN. Use fictional inputs only. Demo access details are in the interface/source.
+
+Not clinically or psychometrically validated. Not for diagnosis, clinical decisions, emergency monitoring or real patient data. Demonstration records are not research observations.
+
+See [architecture](docs/architecture.md), [algorithm](docs/algorithm.md), [limitations](docs/limitations.md), [security](SECURITY.md) and CITATION.cff. Manuscript in preparation; licensing pending institutional approval.
