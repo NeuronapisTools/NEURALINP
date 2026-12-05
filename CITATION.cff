@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "NEURALINP: Computational Prototype for Longitudinal Monitoring of Biopsychosocial Indicators in Mental Health"
+type: software
+authors:
+  - name: NEURONAPIS Research Group
+version: "0.1.0"
+repository-code: "https://github.com/NeuronapisTools/NEURALINP"
+url: "https://www.neuronapis.org/"
