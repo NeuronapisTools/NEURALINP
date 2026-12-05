@@ -7,3 +7,5 @@ authors:
 version: "0.1.0"
 repository-code: "https://github.com/NeuronapisTools/NEURALINP"
 url: "https://www.neuronapis.org/"
+
+license: Apache-2.0
