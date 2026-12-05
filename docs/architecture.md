@@ -1,0 +1,3 @@
+# Architecture
+
+Single HTML file containing markup, CSS and JavaScript. Chart.js 4.4.3 is loaded from a CDN. The individual interface collects seven-day self-reports across well-being, symptoms, context, treatment, functioning and observations. The professional interface displays local records, experimental priority categories and charts. `values()` collects form values, `analyze()` applies deterministic rules, `submitCheckin()` saves records and `renderProfessional()` presents summaries. `db()` and `save()` use localStorage with key `neuralinp_longitudinal_v2`. No actual transmission to a professional or remote database occurs. Demo data generation is explicitly for demonstration, not scientific evidence.
