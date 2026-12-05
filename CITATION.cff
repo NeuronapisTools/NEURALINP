@@ -11,3 +11,8 @@ repository-code: "https://github.com/NeuronapisTools/NEURALINP"
 url: "https://www.neuronapis.org/"
 
 license: Apache-2.0
+
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24858145"
+    description: "Repository-level Zenodo DOI badge target"
