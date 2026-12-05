@@ -1,0 +1,11 @@
+# Local files and sensitive exports
+.env
+.env.*
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
+/data/
+/exports/
+*.csv
+*.xlsx
